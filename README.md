@@ -16,8 +16,9 @@ message to the address the access key was created for. Nothing about email DNS
 
 1. Go to https://web3forms.com, enter `mike@mikemarks.net`, and create an access key.
    The key arrives by email.
-2. In `index.html`, replace `YOUR_WEB3FORMS_ACCESS_KEY` with that key and commit.
-   The key is designed to be public, so committing it is fine.
+2. The key goes in the `access_key` field in `index.html` (already done). It is
+   designed to be public, so committing it is fine. To change which inbox gets
+   messages, create a new key at Web3Forms and swap it in.
 3. Messages arrive in Gmail with **Reply-To** set to the visitor's address, so you can
    reply directly. Check Spam the first time and mark the message "Not spam".
 
