@@ -3,252 +3,239 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mike Marks</title>
-  <meta name="description" content="Mike Marks. Get in touch.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f5d50'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23fff' text-anchor='middle'%3EMM%3C/text%3E%3C/svg%3E">
-  <style>
-    :root {
-      --bg: #f6f4ef;
-      --surface: #ffffff;
-      --text: #1c1b19;
-      --muted: #6b675f;
-      --border: #dcd7cc;
-      --accent: #2f5d50;
-      --accent-hover: #244a40;
-      --accent-text: #ffffff;
-      --focus: rgba(47, 93, 80, 0.28);
-      --error: #b42318;
-      --success: #1e6b45;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #141413;
-        --surface: #1d1c1a;
-        --text: #f1eee8;
-        --muted: #a39e94;
-        --border: #3a3833;
-        --accent: #8cc4b0;
-        --accent-hover: #a6d4c3;
-        --accent-text: #10201b;
-        --focus: rgba(140, 196, 176, 0.3);
-        --error: #f97066;
-        --success: #7fd1a3;
-      }
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-
-    html { -webkit-text-size-adjust: 100%; }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      background: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      font-size: 17px;
-      line-height: 1.6;
-    }
-
-    main {
-      flex: 1;
-      width: 100%;
-      max-width: 38rem;
-      margin: 0 auto;
-      padding: clamp(3rem, 10vh, 7rem) 1.25rem 3rem;
-    }
-
-    h1 {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(2.5rem, 8vw, 3.5rem);
-      font-weight: 700;
-      line-height: 1.05;
-      letter-spacing: -0.02em;
-      margin: 0 0 1rem;
-    }
-
-    .intro {
-      color: var(--muted);
-      font-size: 1.125rem;
-      margin: 0 0 3rem;
-      max-width: 32rem;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: clamp(1.25rem, 4vw, 2rem);
-    }
-
-    h2 {
-      font-size: 1.25rem;
-      margin: 0 0 1.25rem;
-    }
-
-    .field { margin-bottom: 1.1rem; }
-
-    label {
-      display: block;
-      font-size: 0.9rem;
-      font-weight: 600;
-      margin-bottom: 0.35rem;
-    }
-
-    input, textarea {
-      width: 100%;
-      font: inherit;
-      color: var(--text);
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.65rem 0.8rem;
-      transition: border-color 0.15s, box-shadow 0.15s;
-    }
-
-    textarea { resize: vertical; min-height: 9rem; }
-
-    input:focus, textarea:focus {
-      outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px var(--focus);
-    }
-
-    .hp { display: none; }
-
-    button {
-      font: inherit;
-      font-weight: 600;
-      color: var(--accent-text);
-      background: var(--accent);
-      border: 0;
-      border-radius: 8px;
-      padding: 0.7rem 1.4rem;
-      cursor: pointer;
-      transition: background 0.15s;
-    }
-
-    button:hover { background: var(--accent-hover); }
-    button:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--focus); }
-    button:disabled { opacity: 0.6; cursor: progress; }
-
-    .status {
-      margin: 1rem 0 0;
-      font-size: 0.95rem;
-      min-height: 1.5em;
-    }
-    .status.error { color: var(--error); }
-
-    .thanks h2 { color: var(--success); }
-    .thanks p { margin: 0; color: var(--muted); }
-
-    footer {
-      text-align: center;
-      color: var(--muted);
-      font-size: 0.85rem;
-      padding: 2rem 1.25rem;
-    }
-  </style>
+  <title>Mike Marks · Projects</title>
+  <meta name="description" content="Software for laser shops, handmade plaques, engraved gifts and side projects by Mike Marks.">
+  <meta name="theme-color" content="#06060a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mike Marks">
+  <meta property="og:description" content="Software for laser shops, handmade plaques, engraved gifts and side projects.">
+  <meta property="og:url" content="https://www.mikemarks.net/">
+  <meta property="og:image" content="https://www.mikemarks.net/assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/space-grotesk-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
+  <div class="bg" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid"></div>
+    <div class="grain"></div>
+  </div>
+
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Mike Marks, home">
+        <span class="mark">MM</span><span class="name">Mike Marks</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a class="nav-cta" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
   <main>
-    <!-- Edit the heading and intro text below to say whatever you like. -->
-    <h1>Mike Marks</h1>
-    <p class="intro">
-      Thanks for stopping by. If you'd like to get in touch, send me a note
-      below and I'll get back to you.
-    </p>
+    <section class="hero wrap">
+      <p class="eyebrow" data-reveal><span class="dot"></span>Software · Laser work · Side projects</p>
+      <h1 data-reveal style="--delay:.05s">Mike <span class="grad-text">Marks</span></h1>
+      <p class="lead" data-reveal style="--delay:.12s">
+        I build <strong>software for laser shops</strong>, make <strong>handmade plaques and
+        engraved gifts</strong>, and every now and then strap a camera to a kite.
+        Here's everything I've put on the web.
+      </p>
+      <div class="hero-actions" data-reveal style="--delay:.18s">
+        <a class="btn btn-primary" href="#projects">
+          See the projects
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(90deg)"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="contact.html">
+          Get in touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </section>
 
-    <section class="card" aria-labelledby="contact-heading">
-      <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-        <h2 id="contact-heading">Get in touch</h2>
+    <section class="section wrap" id="projects" aria-labelledby="projects-heading">
+      <div class="section-head" data-reveal>
+        <h2 id="projects-heading">Projects</h2>
+        <span class="count">07 sites &amp; products</span>
+      </div>
 
-        <!-- Web3Forms access key: public by design, safe to commit (see README.md). -->
-        <input type="hidden" name="access_key" value="a3c70562-33d7-46e6-aac1-e17b45fc8415">
-        <input type="hidden" name="subject" value="New message from mikemarks.net">
-        <input type="hidden" name="from_name" value="mikemarks.net">
-        <!-- Spam trap: real visitors never see or tick this. -->
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="projects">
 
-        <div class="field">
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required>
+        <!-- Mandala Layers -->
+        <article class="card featured" style="--accent:#2dd4bf" data-reveal>
+          <a href="https://www.mandalalayers.com" target="_blank" rel="noopener">
+            <div class="shot">
+              <div class="chrome"><i></i><i></i><i></i><span>mandalalayers.com</span></div>
+              <div class="shot-frame">
+                <img src="assets/projects/mandalalayers.webp" width="1280" height="800" alt="The Mandala Layers home page: layered wall art, cut right the first time." loading="lazy">
+              </div>
+            </div>
+            <div class="body">
+              <span class="tag">Web app</span>
+              <h3>Mandala Layers Studio</h3>
+              <p>A browser studio that turns a drawing into a stack of laser-cut sheets that actually fit together. Layered mandalas, shadow boxes and lake maps, checked against your material and exported as SVGs that open straight in LightBurn.</p>
+              <span class="visit">mandalalayers.com
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Plaque Designer -->
+        <article class="card" style="--accent:#fb7185" data-reveal>
+          <a href="https://www.plaquedesigner.com" target="_blank" rel="noopener">
+            <div class="shot">
+              <div class="chrome"><i></i><i></i><i></i><span>plaquedesigner.com</span></div>
+              <div class="shot-frame">
+                <img src="assets/projects/plaquedesigner.webp" width="1280" height="800" alt="The Plaque Designer home page showing a USA military plaque in the app." loading="lazy">
+              </div>
+            </div>
+            <div class="body">
+              <span class="tag">Windows app</span>
+              <h3>Plaque Designer</h3>
+              <p>Lays out USA and flag-shaped military plaques in minutes. Place unit logos and a name, and it cuts the stripes and stars around them, previews the finished resin colors, and exports a layered SVG for LightBurn.</p>
+              <span class="visit">plaquedesigner.com
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Hood Prop Designer -->
+        <article class="card" style="--accent:#ff8a3d" data-reveal>
+          <a href="https://www.hoodpropdesigner.com" target="_blank" rel="noopener">
+            <div class="shot">
+              <div class="chrome"><i></i><i></i><i></i><span>hoodpropdesigner.com</span></div>
+              <div class="shot-frame">
+                <img src="assets/projects/hoodpropdesigner.webp" width="1280" height="800" alt="The Hood Prop Designer home page showing an acrylic hood prop in the app." loading="lazy">
+              </div>
+            </div>
+            <div class="body">
+              <span class="tag">Windows app</span>
+              <h3>Hood Prop Designer</h3>
+              <p>Lays out custom acrylic hood props for laser shops. Drag a design past the edge and the cut line grows around it on its own. Send the customer a proof, then export a cut-ready SVG.</p>
+              <span class="visit">hoodpropdesigner.com
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Tribute Plaques -->
+        <article class="card" style="--accent:#f5b759" data-reveal>
+          <a href="https://www.tributeplaques.com" target="_blank" rel="noopener">
+            <div class="shot">
+              <div class="chrome"><i></i><i></i><i></i><span>tributeplaques.com</span></div>
+              <div class="shot-frame">
+                <img src="assets/projects/tributeplaques.webp" width="1280" height="800" alt="The Tribute Plaques home page with handmade oak and resin military plaques." loading="lazy">
+              </div>
+            </div>
+            <div class="body">
+              <span class="tag">Handmade</span>
+              <h3>Tribute Plaques</h3>
+              <p>Military, police and fire plaques for retirements and memorials, handmade one at a time from 3/4" red oak with hand-poured resin inlay. More than 700 built since 2018.</p>
+              <span class="visit">tributeplaques.com
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Laser Creations Shop -->
+        <article class="card" style="--accent:#d4f53c" data-reveal>
+          <a href="https://www.lasercreations.shop" target="_blank" rel="noopener">
+            <div class="shot">
+              <div class="chrome"><i></i><i></i><i></i><span>lasercreations.shop</span></div>
+              <div class="shot-frame">
+                <img src="assets/projects/lasercreations.webp" width="1280" height="800" alt="The Laser Creations Shop home page featuring layered wood wall art." loading="lazy">
+              </div>
+            </div>
+            <div class="body">
+              <span class="tag">Online store</span>
+              <h3>Laser Creations Shop</h3>
+              <p>An online store for custom laser-engraved portraits, layered wood wall art and personalized gifts, from one-off photo keepsakes to bulk orders.</p>
+              <span class="visit">lasercreations.shop
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- KiteCam -->
+        <article class="card" style="--accent:#38bdf8" data-reveal>
+          <a href="https://www.kitecam.fly" target="_blank" rel="noopener">
+            <div class="shot">
+              <div class="chrome"><i></i><i></i><i></i><span>kitecam.fly</span></div>
+              <div class="shot-frame">
+                <img src="assets/projects/kitecam.webp" width="1280" height="800" alt="The KiteCam home page: a camera on a stunt kite." loading="lazy">
+              </div>
+            </div>
+            <div class="body">
+              <span class="tag">Side project</span>
+              <h3>KiteCam</h3>
+              <p>A featherweight camera riding under a dual-line stunt kite, catching loops, dives and near-misses from the kite's point of view. Footage is on the way.</p>
+              <span class="visit">kitecam.fly
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <!-- Six Film Under: the site blocks automated browsers, so it uses a generated cover.
+             Replace the description below with a sentence about the project. -->
+        <article class="card" style="--accent:#a78bfa" data-reveal>
+          <a href="https://www.sixfilmunder.com" target="_blank" rel="noopener">
+            <div class="shot">
+              <div class="chrome"><i></i><i></i><i></i><span>sixfilmunder.com</span></div>
+              <div class="shot-frame">
+                <div class="cover" role="img" aria-label="Six Film Under"><span>Six Film<br><span class="grad-text">Under</span></span></div>
+              </div>
+            </div>
+            <div class="body">
+              <span class="tag">Project</span>
+              <h3>Six Film Under</h3>
+              <p>One of my newest projects. Head over to the site to take a look.</p>
+              <span class="visit">sixfilmunder.com
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="cta" data-reveal>
+        <div>
+          <h2>Have a question <span class="grad-text">or an idea?</span></h2>
+          <p>About one of these projects, a custom order, or something new. Send a note and I'll get back to you.</p>
         </div>
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" maxlength="200" required>
-        </div>
-        <div class="field">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
-        </div>
-
-        <button type="submit">Send message</button>
-        <p class="status" role="status" aria-live="polite"></p>
-      </form>
-
-      <div class="thanks" hidden tabindex="-1">
-        <h2>Thanks, your message is on its way.</h2>
-        <p>I'll reply to the email address you gave as soon as I can.</p>
+        <a class="btn btn-primary" href="contact.html">
+          Get in touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
       </div>
     </section>
   </main>
 
-  <footer>&copy; <span id="year">2026</span> Mike Marks</footer>
+  <footer class="footer">
+    <div class="wrap">
+      <span>&copy; <span data-year>2026</span> Mike Marks</span>
+      <nav aria-label="Footer">
+        <a href="#projects">Projects</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
 
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    (function () {
-      var form = document.getElementById('contact-form');
-      var thanks = document.querySelector('.thanks');
-      var status = form.querySelector('.status');
-      var button = form.querySelector('button[type="submit"]');
-
-      function showError(text) {
-        status.textContent = text;
-        status.className = 'status error';
-      }
-
-      form.addEventListener('submit', async function (event) {
-        event.preventDefault();
-
-        if (form.access_key.value.indexOf('YOUR_') === 0) {
-          showError('The contact form is not set up yet: add the Web3Forms access key to index.html.');
-          return;
-        }
-
-        button.disabled = true;
-        button.textContent = 'Sending…';
-        status.textContent = '';
-        status.className = 'status';
-
-        try {
-          var response = await fetch(form.action, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify(Object.fromEntries(new FormData(form)))
-          });
-          var result = await response.json();
-
-          if (response.ok && result.success) {
-            form.reset();
-            form.hidden = true;
-            thanks.hidden = false;
-            thanks.focus();
-          } else {
-            showError(result.message || 'Something went wrong. Please try again.');
-          }
-        } catch (err) {
-          showError('Your message could not be sent. Please check your connection and try again.');
-        } finally {
-          button.disabled = false;
-          button.textContent = 'Send message';
-        }
-      });
-    })();
-  </script>
+  <script src="assets/site.js" defer></script>
 </body>
 </html>

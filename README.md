@@ -1,8 +1,15 @@
 # mikemarks.net
 
-A one-page landing site with a contact form, hosted on GitHub Pages.
+A dark, two-page personal site hosted on GitHub Pages. There is no build step: edit
+the files and push to `main`.
 
-- `index.html`: the whole site (HTML, CSS and a little JavaScript, no build step).
+- `index.html`: the home page, with the project list.
+- `contact.html`: the contact form.
+- `assets/styles.css`: all styling. Colours live at the top under `:root`.
+- `assets/site.js`: scroll animations, the card glow, and the contact form logic.
+- `assets/projects/`: project screenshots (1280×800 WebP).
+- `assets/fonts/`: self-hosted Inter and Space Grotesk (SIL Open Font License).
+- `assets/og.jpg`: the preview image shown when the site is shared on social media.
 - `CNAME`: tells GitHub Pages to serve the site at `www.mikemarks.net`.
 - `.nojekyll`: tells GitHub Pages to serve the files as they are.
 
@@ -10,13 +17,29 @@ The contact form posts to [Web3Forms](https://web3forms.com), which emails each
 message to the address the access key was created for. Nothing about email DNS
 (MX, SPF, DKIM) changes, so Gmail keeps working exactly as before.
 
+## Editing projects
+
+Each project is one `<article class="card">` block in `index.html`. To add a
+project, copy a block and change:
+
+- `--accent` in its `style` attribute: the colour of its tag, glow and arrow.
+- the link, the screenshot path and alt text, the tag, the title and the description.
+
+The first card has the extra class `featured`, which makes it full width. Update the
+count in the "Projects" heading when you add or remove one.
+
+Screenshots are 1280×800 WebP files of each site's home page. Six Film Under uses
+a generated cover instead, because its host blocks automated browsers. To use a real
+screenshot, save one as `assets/projects/sixfilmunder.webp` and swap the
+`<div class="cover">` for an `<img>` like the other cards.
+
 ## One-time setup
 
 ### 1. Contact form key
 
 1. Go to https://web3forms.com, enter `mike@mikemarks.net`, and create an access key.
    The key arrives by email.
-2. The key goes in the `access_key` field in `index.html` (already done). It is
+2. The key goes in the `access_key` field in `contact.html` (already done). It is
    designed to be public, so committing it is fine. To change which inbox gets
    messages, create a new key at Web3Forms and swap it in.
 3. Messages arrive in Gmail with **Reply-To** set to the visitor's address, so you can
@@ -64,6 +87,6 @@ In your GitHub **profile** settings (not the repository's) go to **Pages → Add
 domain**, enter `mikemarks.net`, and add the TXT record GitHub shows you at IONOS.
 This stops anyone else from claiming your domain on GitHub Pages.
 
-## Editing the site
+## Publishing changes
 
-Edit `index.html` and push to `main`. GitHub Pages redeploys within a minute or two.
+Commit and push to `main`. GitHub Pages redeploys within a minute or two.
