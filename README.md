@@ -10,6 +10,9 @@ the files and push to `main`.
 - `assets/projects/`: project screenshots (1280×800 WebP).
 - `assets/fonts/`: self-hosted Inter and Space Grotesk (SIL Open Font License).
 - `assets/og.jpg`: the preview image shown when the site is shared on social media.
+- `404.html`: the page shown for broken links (not indexed by search engines).
+- `sitemap.xml` and `robots.txt`: tell search engines which pages exist. If you add a
+  page, add it to `sitemap.xml` too.
 - `CNAME`: tells GitHub Pages to serve the site at `www.mikemarks.net`.
 - `.nojekyll`: tells GitHub Pages to serve the files as they are.
 
@@ -26,7 +29,8 @@ project, copy a block and change:
 - the link, the screenshot path and alt text, the tag, the title and the description.
 
 The first card has the extra class `featured`, which makes it full width. Update the
-count in the "Projects" heading when you add or remove one.
+count in the "Projects" heading when you add or remove one, and add the project to
+the `ItemList` in the structured data (`application/ld+json`) near the top of the file.
 
 Screenshots are 1280×800 WebP files of each site's home page. Six Film Under uses
 a generated cover instead, because its host blocks automated browsers. To use a real
