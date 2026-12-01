@@ -195,11 +195,17 @@ main { flex: 1; }
 .nav-links a:hover { color: var(--text); background: var(--surface-hover); }
 .nav-links a[aria-current="page"] { color: var(--text); }
 
-.nav-links a.nav-cta {
-  color: var(--text);
-  border: 1px solid var(--border-strong);
+.nav-links a { position: relative; }
+.nav-links a[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 2px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--grad);
 }
-.nav-links a.nav-cta:hover { border-color: rgba(255, 255, 255, 0.35); }
 
 /* ---------- Buttons ---------- */
 
